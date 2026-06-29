@@ -1,0 +1,747 @@
+{
+  "Tropical Africa": {
+    "sakit": [
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L <= -1.1125",
+          "Milk_Yield_L <= -1.4955",
+          "Ambient_Temperature_C <= 0.1083"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 96.3,
+        "support": 82,
+        "depth": 4,
+        "n_sakit": 79,
+        "n_sehat": 3
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L <= -1.1125",
+          "Milk_Yield_L <= -1.4955",
+          "Ambient_Temperature_C > 0.1083"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 85.2,
+        "support": 61,
+        "depth": 4,
+        "n_sakit": 52,
+        "n_sehat": 9
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L <= -1.1125",
+          "Milk_Yield_L > -1.4955",
+          "Body_Temperature_C > 0.8215"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 82.8,
+        "support": 99,
+        "depth": 4,
+        "n_sakit": 82,
+        "n_sehat": 17
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L <= -1.1125",
+          "Milk_Yield_L > -1.4955",
+          "Body_Temperature_C <= 0.8215"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 68.5,
+        "support": 375,
+        "depth": 4,
+        "n_sakit": 257,
+        "n_sehat": 118
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L > -1.1125",
+          "Milk_Yield_L <= -0.5068",
+          "Breed_Ankole <= 0.5000"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 57.7,
+        "support": 1317,
+        "depth": 4,
+        "n_sakit": 760,
+        "n_sehat": 557
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3930",
+          "Previous_Week_Avg_Yield <= 1.5056",
+          "Breed_Brown_Swiss > 0.5000"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 55.6,
+        "support": 54,
+        "depth": 3,
+        "n_sakit": 30,
+        "n_sehat": 24
+      }
+    ],
+    "sehat": [
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3930",
+          "Previous_Week_Avg_Yield > 1.5056",
+          "Milk_Yield_L > 1.9003",
+          "Feed_Quantity_kg <= 0.2285"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 98.5,
+        "support": 137,
+        "depth": 4,
+        "n_sakit": 2,
+        "n_sehat": 135
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3930",
+          "Previous_Week_Avg_Yield > 1.5056",
+          "Milk_Yield_L > 1.9003",
+          "Feed_Quantity_kg > 0.2285"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 92.0,
+        "support": 138,
+        "depth": 4,
+        "n_sakit": 11,
+        "n_sehat": 127
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3930",
+          "Previous_Week_Avg_Yield > 1.5056",
+          "Milk_Yield_L <= 1.9003",
+          "Ambient_Temperature_C > 0.0828"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 91.6,
+        "support": 95,
+        "depth": 4,
+        "n_sakit": 8,
+        "n_sehat": 87
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3930",
+          "Previous_Week_Avg_Yield > 1.5056",
+          "Milk_Yield_L <= 1.9003",
+          "Ambient_Temperature_C <= 0.0828"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 79.2,
+        "support": 120,
+        "depth": 4,
+        "n_sakit": 25,
+        "n_sehat": 95
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L > -1.1125",
+          "Milk_Yield_L > -0.5068",
+          "Breed_Rathi > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 78.1,
+        "support": 73,
+        "depth": 4,
+        "n_sakit": 16,
+        "n_sehat": 57
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3930",
+          "Previous_Week_Avg_Yield <= 1.5056",
+          "Breed_Brown_Swiss <= 0.5000",
+          "Breed_Fleckvieh <= 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 72.4,
+        "support": 1127,
+        "depth": 4,
+        "n_sakit": 311,
+        "n_sehat": 816
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3930",
+          "Milk_Yield_L > -1.1125",
+          "Milk_Yield_L <= -0.5068",
+          "Breed_Ankole > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 72.2,
+        "support": 72,
+        "depth": 4,
+        "n_sakit": 20,
+        "n_sehat": 52
+      }
+    ]
+  },
+  "Tropical Asia": {
+    "sakit": [
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3570",
+          "Milk_Yield_L <= -0.9187",
+          "Breed_NDama <= 0.5000",
+          "Milk_Yield_L <= -1.2498"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 83.6,
+        "support": 335,
+        "depth": 4,
+        "n_sakit": 280,
+        "n_sehat": 55
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3570",
+          "Milk_Yield_L > -0.9187",
+          "Breed_Jersey > 0.5000"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 78.8,
+        "support": 52,
+        "depth": 3,
+        "n_sakit": 41,
+        "n_sehat": 11
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3570",
+          "Milk_Yield_L <= -0.9187",
+          "Breed_NDama <= 0.5000",
+          "Milk_Yield_L > -1.2498"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 66.4,
+        "support": 557,
+        "depth": 4,
+        "n_sakit": 370,
+        "n_sehat": 187
+      }
+    ],
+    "sehat": [
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L > 1.2201",
+          "Milk_Yield_L > 1.6812",
+          "Breed_Holstein-Friesian <= 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 93.9,
+        "support": 311,
+        "depth": 4,
+        "n_sakit": 19,
+        "n_sehat": 292
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L > 1.2201",
+          "Milk_Yield_L <= 1.6812",
+          "Ambient_Temperature_C > 0.4675"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 92.5,
+        "support": 93,
+        "depth": 4,
+        "n_sakit": 7,
+        "n_sehat": 86
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L <= 1.2201",
+          "Breed_Illawarra_Shorthorn > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 86.4,
+        "support": 59,
+        "depth": 3,
+        "n_sakit": 8,
+        "n_sehat": 51
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L > 1.2201",
+          "Milk_Yield_L > 1.6812",
+          "Breed_Holstein-Friesian > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 83.3,
+        "support": 66,
+        "depth": 4,
+        "n_sakit": 11,
+        "n_sehat": 55
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3570",
+          "Milk_Yield_L > -0.9187",
+          "Breed_Jersey <= 0.5000",
+          "Breed_Africander > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 82.0,
+        "support": 50,
+        "depth": 4,
+        "n_sakit": 9,
+        "n_sehat": 41
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L > 1.2201",
+          "Milk_Yield_L <= 1.6812",
+          "Ambient_Temperature_C <= 0.4675"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 77.3,
+        "support": 273,
+        "depth": 4,
+        "n_sakit": 62,
+        "n_sehat": 211
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L <= 1.2201",
+          "Breed_Illawarra_Shorthorn <= 0.5000",
+          "Water_Intake_L > -0.1363"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 68.3,
+        "support": 543,
+        "depth": 4,
+        "n_sakit": 172,
+        "n_sehat": 371
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.3570",
+          "Milk_Yield_L <= 1.2201",
+          "Breed_Illawarra_Shorthorn <= 0.5000",
+          "Water_Intake_L <= -0.1363"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 59.6,
+        "support": 401,
+        "depth": 4,
+        "n_sakit": 162,
+        "n_sehat": 239
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.3570",
+          "Milk_Yield_L <= -0.9187",
+          "Breed_NDama > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 55.7,
+        "support": 97,
+        "depth": 3,
+        "n_sakit": 43,
+        "n_sehat": 54
+      }
+    ]
+  },
+  "Tropical Australia/Oceania": {
+    "sakit": [
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.0930",
+          "Milk_Yield_L <= -0.8486",
+          "Milk_Yield_L <= -1.3486",
+          "Respiratory_Rate <= -0.5999"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 90.4,
+        "support": 83,
+        "depth": 4,
+        "n_sakit": 75,
+        "n_sehat": 8
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.0930",
+          "Milk_Yield_L <= -0.8486",
+          "Milk_Yield_L <= -1.3486",
+          "Respiratory_Rate > -0.5999"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 77.1,
+        "support": 192,
+        "depth": 4,
+        "n_sakit": 148,
+        "n_sehat": 44
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.0930",
+          "Milk_Yield_L <= -0.8486",
+          "Milk_Yield_L > -1.3486",
+          "Breed_Africander <= 0.5000"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 68.0,
+        "support": 870,
+        "depth": 4,
+        "n_sakit": 592,
+        "n_sehat": 278
+      }
+    ],
+    "sehat": [
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L > 1.1947",
+          "Milk_Yield_L > 1.9177",
+          "Respiratory_Rate > 0.0730"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 98.5,
+        "support": 136,
+        "depth": 4,
+        "n_sakit": 2,
+        "n_sehat": 134
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L > 1.1947",
+          "Milk_Yield_L > 1.9177",
+          "Respiratory_Rate <= 0.0730"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 90.8,
+        "support": 142,
+        "depth": 4,
+        "n_sakit": 13,
+        "n_sehat": 129
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L <= 1.1947",
+          "Breed_Tharparkar > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 87.5,
+        "support": 56,
+        "depth": 3,
+        "n_sakit": 7,
+        "n_sehat": 49
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L > 1.1947",
+          "Milk_Yield_L <= 1.9177",
+          "Parity > -1.1825"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 82.7,
+        "support": 405,
+        "depth": 4,
+        "n_sakit": 70,
+        "n_sehat": 335
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.0930",
+          "Milk_Yield_L > -0.8486",
+          "Breed_Hariana > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 74.7,
+        "support": 83,
+        "depth": 3,
+        "n_sakit": 21,
+        "n_sehat": 62
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.0930",
+          "Milk_Yield_L > -0.8486",
+          "Breed_Hariana <= 0.5000",
+          "Breed_Ongole > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 73.5,
+        "support": 68,
+        "depth": 4,
+        "n_sakit": 18,
+        "n_sehat": 50
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L > 1.1947",
+          "Milk_Yield_L <= 1.9177",
+          "Parity <= -1.1825"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 71.8,
+        "support": 78,
+        "depth": 4,
+        "n_sakit": 22,
+        "n_sehat": 56
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L <= 1.1947",
+          "Breed_Tharparkar <= 0.5000",
+          "Ambient_Temperature_C > 0.7086"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 70.3,
+        "support": 333,
+        "depth": 4,
+        "n_sakit": 99,
+        "n_sehat": 234
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.0930",
+          "Milk_Yield_L <= 1.1947",
+          "Breed_Tharparkar <= 0.5000",
+          "Ambient_Temperature_C <= 0.7086"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 60.9,
+        "support": 1071,
+        "depth": 4,
+        "n_sakit": 419,
+        "n_sehat": 652
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.0930",
+          "Milk_Yield_L <= -0.8486",
+          "Milk_Yield_L > -1.3486",
+          "Breed_Africander > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 58.9,
+        "support": 56,
+        "depth": 4,
+        "n_sakit": 23,
+        "n_sehat": 33
+      }
+    ]
+  },
+  "Tropical South America": {
+    "sakit": [
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L <= -0.8361",
+          "Milk_Yield_L <= -1.3082",
+          "Ambient_Temperature_C <= 0.6441"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 82.4,
+        "support": 233,
+        "depth": 4,
+        "n_sakit": 192,
+        "n_sehat": 41
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L <= -0.8361",
+          "Milk_Yield_L <= -1.3082",
+          "Ambient_Temperature_C > 0.6441"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 68.8,
+        "support": 93,
+        "depth": 4,
+        "n_sakit": 64,
+        "n_sehat": 29
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L <= -0.8361",
+          "Milk_Yield_L > -1.3082",
+          "Breed_NDama <= 0.5000"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 64.3,
+        "support": 815,
+        "depth": 4,
+        "n_sakit": 524,
+        "n_sehat": 291
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L > -0.8361",
+          "Breed_White_Fulani <= 0.5000",
+          "Previous_Week_Avg_Yield <= -0.6431"
+        ],
+        "prediction": "SAKIT",
+        "confidence": 56.2,
+        "support": 541,
+        "depth": 4,
+        "n_sakit": 304,
+        "n_sehat": 237
+      }
+    ],
+    "sehat": [
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L > 1.1941",
+          "Milk_Yield_L > 2.1617",
+          "Milk_Yield_L > 2.4635"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 100.0,
+        "support": 98,
+        "depth": 4,
+        "n_sakit": 0,
+        "n_sehat": 98
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L > 1.1941",
+          "Milk_Yield_L > 2.1617",
+          "Milk_Yield_L <= 2.4635"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 92.9,
+        "support": 84,
+        "depth": 4,
+        "n_sakit": 6,
+        "n_sehat": 78
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L > 1.1941",
+          "Milk_Yield_L <= 2.1617",
+          "Milk_Yield_L <= 1.3757"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 89.0,
+        "support": 173,
+        "depth": 4,
+        "n_sakit": 19,
+        "n_sehat": 154
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L > 1.1941",
+          "Milk_Yield_L <= 2.1617",
+          "Milk_Yield_L > 1.3757"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 81.0,
+        "support": 411,
+        "depth": 4,
+        "n_sakit": 78,
+        "n_sehat": 333
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L > -0.8361",
+          "Breed_White_Fulani > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 79.6,
+        "support": 98,
+        "depth": 3,
+        "n_sakit": 20,
+        "n_sehat": 78
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L <= 1.1941",
+          "Parity <= -0.5696",
+          "Water_Intake_L > 0.6578"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 76.8,
+        "support": 56,
+        "depth": 4,
+        "n_sakit": 13,
+        "n_sehat": 43
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L <= 1.1941",
+          "Parity > -0.5696",
+          "Parity <= 1.1906"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 76.6,
+        "support": 308,
+        "depth": 4,
+        "n_sakit": 72,
+        "n_sehat": 236
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L > 0.6269",
+          "Milk_Yield_L <= 1.1941",
+          "Parity > -0.5696",
+          "Parity > 1.1906"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 61.6,
+        "support": 112,
+        "depth": 4,
+        "n_sakit": 43,
+        "n_sehat": 69
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L <= -0.8361",
+          "Milk_Yield_L > -1.3082",
+          "Breed_NDama > 0.5000"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 58.5,
+        "support": 65,
+        "depth": 4,
+        "n_sakit": 27,
+        "n_sehat": 38
+      },
+      {
+        "conditions": [
+          "Milk_Yield_L <= 0.6269",
+          "Milk_Yield_L > -0.8361",
+          "Breed_White_Fulani <= 0.5000",
+          "Previous_Week_Avg_Yield > -0.6431"
+        ],
+        "prediction": "SEHAT",
+        "confidence": 55.1,
+        "support": 2368,
+        "depth": 4,
+        "n_sakit": 1063,
+        "n_sehat": 1305
+      }
+    ]
+  }
+}

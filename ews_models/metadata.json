@@ -1,0 +1,1619 @@
+{
+  "REGION_LIST": [
+    "Tropical Africa",
+    "Tropical Asia",
+    "Tropical Australia/Oceania",
+    "Tropical South America"
+  ],
+  "NUMERICAL_FEATURES": [
+    "Body_Temperature_C",
+    "Heart_Rate_bpm",
+    "Respiratory_Rate",
+    "Rumination_Time_hrs",
+    "Resting_Hours",
+    "Body_Condition_Score",
+    "Milk_Yield_L",
+    "Previous_Week_Avg_Yield",
+    "Feed_Quantity_kg",
+    "Water_Intake_L",
+    "Ambient_Temperature_C",
+    "Parity"
+  ],
+  "CATEGORICAL_FEATURES": [
+    "Breed",
+    "Management_System"
+  ],
+  "TARGET": "Binary_Target",
+  "MODEL_NAMES": [
+    "Decision Tree",
+    "Naive Bayes",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "scalers_info": {
+    "Tropical Africa": {
+      "mean": [
+        38.48589790007241,
+        65.08653149891383,
+        25.02371469949312,
+        8.028149891383055,
+        10.062110789283128,
+        3.408399710354815,
+        8.686889934829834,
+        8.737945329471398,
+        12.036984069514844,
+        64.51265387400434,
+        21.873968139029685,
+        3.459268645908762
+      ],
+      "std": [
+        0.8084021400196496,
+        11.987628171224186,
+        5.944924227617672,
+        1.9302994280550523,
+        2.8870744868676517,
+        0.6393660664684986,
+        5.745350164260756,
+        5.882880675600548,
+        3.9965058542673244,
+        19.710620395848736,
+        11.781734816013808,
+        1.7104819883270586
+      ],
+      "numerical_features": [
+        "Body_Temperature_C",
+        "Heart_Rate_bpm",
+        "Respiratory_Rate",
+        "Rumination_Time_hrs",
+        "Resting_Hours",
+        "Body_Condition_Score",
+        "Milk_Yield_L",
+        "Previous_Week_Avg_Yield",
+        "Feed_Quantity_kg",
+        "Water_Intake_L",
+        "Ambient_Temperature_C",
+        "Parity"
+      ],
+      "categorical_features": [
+        "Breed",
+        "Management_System"
+      ]
+    },
+    "Tropical Asia": {
+      "mean": [
+        38.497093338147685,
+        64.84618162123127,
+        24.9422278389601,
+        8.00908106156346,
+        10.087542877775771,
+        3.395919841126557,
+        8.715540711319735,
+        8.750487452608775,
+        11.980303303845462,
+        65.10077631341396,
+        21.927116808088105,
+        3.533309261599567
+      ],
+      "std": [
+        0.7966352786817367,
+        11.975413721628515,
+        6.012106593539948,
+        1.9444818819522443,
+        2.8141769786033963,
+        0.633047260034625,
+        5.76950914972602,
+        5.9077697176979855,
+        3.9571239948485974,
+        19.444981691733453,
+        11.706181539466945,
+        1.7113727277627167
+      ],
+      "numerical_features": [
+        "Body_Temperature_C",
+        "Heart_Rate_bpm",
+        "Respiratory_Rate",
+        "Rumination_Time_hrs",
+        "Resting_Hours",
+        "Body_Condition_Score",
+        "Milk_Yield_L",
+        "Previous_Week_Avg_Yield",
+        "Feed_Quantity_kg",
+        "Water_Intake_L",
+        "Ambient_Temperature_C",
+        "Parity"
+      ],
+      "categorical_features": [
+        "Breed",
+        "Management_System"
+      ]
+    },
+    "Tropical Australia/Oceania": {
+      "mean": [
+        38.51602930664761,
+        64.78431022158685,
+        25.066297355253752,
+        8.052108649035025,
+        10.030039313795568,
+        3.3982308791994282,
+        8.84455861329521,
+        8.87832737669764,
+        12.049499642601859,
+        65.08845604002859,
+        21.944549678341673,
+        3.513581129378127
+      ],
+      "std": [
+        0.8113398597234098,
+        11.970931125061862,
+        5.944802146945957,
+        1.9784112295473257,
+        2.8673496712338564,
+        0.6314506265733453,
+        5.809269277996772,
+        5.960842119007611,
+        3.951124933664123,
+        19.84967961860932,
+        11.720638369532082,
+        1.7028110212897214
+      ],
+      "numerical_features": [
+        "Body_Temperature_C",
+        "Heart_Rate_bpm",
+        "Respiratory_Rate",
+        "Rumination_Time_hrs",
+        "Resting_Hours",
+        "Body_Condition_Score",
+        "Milk_Yield_L",
+        "Previous_Week_Avg_Yield",
+        "Feed_Quantity_kg",
+        "Water_Intake_L",
+        "Ambient_Temperature_C",
+        "Parity"
+      ],
+      "categorical_features": [
+        "Breed",
+        "Management_System"
+      ]
+    },
+    "Tropical South America": {
+      "mean": [
+        38.4958921235935,
+        64.86176102875514,
+        24.908555099124843,
+        8.012091444900875,
+        10.159957135202715,
+        3.40319699946419,
+        8.70976424361493,
+        8.751607429898197,
+        11.954063225575997,
+        65.17847829969637,
+        21.9713163064833,
+        3.4707983568494374
+      ],
+      "std": [
+        0.7926575806473085,
+        12.133794542562413,
+        5.927332474601641,
+        1.9385621251096097,
+        2.8929962167529517,
+        0.6349122390508684,
+        5.782580700572691,
+        5.903549371660035,
+        3.88529141559646,
+        19.491076432084405,
+        11.765799312841095,
+        1.704399795382914
+      ],
+      "numerical_features": [
+        "Body_Temperature_C",
+        "Heart_Rate_bpm",
+        "Respiratory_Rate",
+        "Rumination_Time_hrs",
+        "Resting_Hours",
+        "Body_Condition_Score",
+        "Milk_Yield_L",
+        "Previous_Week_Avg_Yield",
+        "Feed_Quantity_kg",
+        "Water_Intake_L",
+        "Ambient_Temperature_C",
+        "Parity"
+      ],
+      "categorical_features": [
+        "Breed",
+        "Management_System"
+      ]
+    }
+  },
+  "benchmark": [
+    {
+      "Kawasan": "Africa",
+      "Region_Full": "Tropical Africa",
+      "Model": "Decision Tree",
+      "Accuracy": 65.03,
+      "Precision": 60.53,
+      "Recall": 63.17,
+      "F1-Score": 61.82,
+      "AUC-ROC": 68.77,
+      "Specificity": 66.54,
+      "TP": 391,
+      "TN": 507,
+      "FP": 255,
+      "FN": 228
+    },
+    {
+      "Kawasan": "Africa",
+      "Region_Full": "Tropical Africa",
+      "Model": "Naive Bayes",
+      "Accuracy": 61.12,
+      "Precision": 54.92,
+      "Recall": 73.99,
+      "F1-Score": 63.04,
+      "AUC-ROC": 66.36,
+      "Specificity": 50.66,
+      "TP": 458,
+      "TN": 386,
+      "FP": 376,
+      "FN": 161
+    },
+    {
+      "Kawasan": "Africa",
+      "Region_Full": "Tropical Africa",
+      "Model": "Random Forest",
+      "Accuracy": 66.91,
+      "Precision": 60.89,
+      "Recall": 73.18,
+      "F1-Score": 66.47,
+      "AUC-ROC": 70.2,
+      "Specificity": 61.81,
+      "TP": 453,
+      "TN": 471,
+      "FP": 291,
+      "FN": 166
+    },
+    {
+      "Kawasan": "Africa",
+      "Region_Full": "Tropical Africa",
+      "Model": "XGBoost",
+      "Accuracy": 68.86,
+      "Precision": 66.55,
+      "Recall": 61.39,
+      "F1-Score": 63.87,
+      "AUC-ROC": 74.54,
+      "Specificity": 74.93,
+      "TP": 380,
+      "TN": 571,
+      "FP": 191,
+      "FN": 239
+    },
+    {
+      "Kawasan": "Asia",
+      "Region_Full": "Tropical Asia",
+      "Model": "Decision Tree",
+      "Accuracy": 64.48,
+      "Precision": 58.9,
+      "Recall": 70.4,
+      "F1-Score": 64.14,
+      "AUC-ROC": 69.83,
+      "Specificity": 59.61,
+      "TP": 440,
+      "TN": 453,
+      "FP": 307,
+      "FN": 185
+    },
+    {
+      "Kawasan": "Asia",
+      "Region_Full": "Tropical Asia",
+      "Model": "Naive Bayes",
+      "Accuracy": 61.16,
+      "Precision": 55.1,
+      "Recall": 75.2,
+      "F1-Score": 63.6,
+      "AUC-ROC": 66.04,
+      "Specificity": 49.61,
+      "TP": 470,
+      "TN": 377,
+      "FP": 383,
+      "FN": 155
+    },
+    {
+      "Kawasan": "Asia",
+      "Region_Full": "Tropical Asia",
+      "Model": "Random Forest",
+      "Accuracy": 63.39,
+      "Precision": 57.7,
+      "Recall": 70.72,
+      "F1-Score": 63.55,
+      "AUC-ROC": 69.88,
+      "Specificity": 57.37,
+      "TP": 442,
+      "TN": 436,
+      "FP": 324,
+      "FN": 183
+    },
+    {
+      "Kawasan": "Asia",
+      "Region_Full": "Tropical Asia",
+      "Model": "XGBoost",
+      "Accuracy": 67.36,
+      "Precision": 65.36,
+      "Recall": 58.88,
+      "F1-Score": 61.95,
+      "AUC-ROC": 73.05,
+      "Specificity": 74.34,
+      "TP": 368,
+      "TN": 565,
+      "FP": 195,
+      "FN": 257
+    },
+    {
+      "Kawasan": "Australia/Oceania",
+      "Region_Full": "Tropical Australia/Oceania",
+      "Model": "Decision Tree",
+      "Accuracy": 59.93,
+      "Precision": 54.98,
+      "Recall": 72.6,
+      "F1-Score": 62.58,
+      "AUC-ROC": 65.79,
+      "Specificity": 49.07,
+      "TP": 469,
+      "TN": 370,
+      "FP": 384,
+      "FN": 177
+    },
+    {
+      "Kawasan": "Australia/Oceania",
+      "Region_Full": "Tropical Australia/Oceania",
+      "Model": "Naive Bayes",
+      "Accuracy": 59.64,
+      "Precision": 54.58,
+      "Recall": 74.77,
+      "F1-Score": 63.1,
+      "AUC-ROC": 65.38,
+      "Specificity": 46.68,
+      "TP": 483,
+      "TN": 352,
+      "FP": 402,
+      "FN": 163
+    },
+    {
+      "Kawasan": "Australia/Oceania",
+      "Region_Full": "Tropical Australia/Oceania",
+      "Model": "Random Forest",
+      "Accuracy": 63.86,
+      "Precision": 58.91,
+      "Recall": 71.67,
+      "F1-Score": 64.66,
+      "AUC-ROC": 70.24,
+      "Specificity": 57.16,
+      "TP": 463,
+      "TN": 431,
+      "FP": 323,
+      "FN": 183
+    },
+    {
+      "Kawasan": "Australia/Oceania",
+      "Region_Full": "Tropical Australia/Oceania",
+      "Model": "XGBoost",
+      "Accuracy": 67.86,
+      "Precision": 65.81,
+      "Recall": 63.16,
+      "F1-Score": 64.45,
+      "AUC-ROC": 74.8,
+      "Specificity": 71.88,
+      "TP": 408,
+      "TN": 542,
+      "FP": 212,
+      "FN": 238
+    },
+    {
+      "Kawasan": "South America",
+      "Region_Full": "Tropical South America",
+      "Model": "Decision Tree",
+      "Accuracy": 61.5,
+      "Precision": 55.41,
+      "Recall": 68.33,
+      "F1-Score": 61.2,
+      "AUC-ROC": 66.11,
+      "Specificity": 56.04,
+      "TP": 425,
+      "TN": 436,
+      "FP": 342,
+      "FN": 197
+    },
+    {
+      "Kawasan": "South America",
+      "Region_Full": "Tropical South America",
+      "Model": "Naive Bayes",
+      "Accuracy": 59.71,
+      "Precision": 53.39,
+      "Recall": 73.47,
+      "F1-Score": 61.84,
+      "AUC-ROC": 67.0,
+      "Specificity": 48.71,
+      "TP": 457,
+      "TN": 379,
+      "FP": 399,
+      "FN": 165
+    },
+    {
+      "Kawasan": "South America",
+      "Region_Full": "Tropical South America",
+      "Model": "Random Forest",
+      "Accuracy": 63.43,
+      "Precision": 57.55,
+      "Recall": 67.36,
+      "F1-Score": 62.07,
+      "AUC-ROC": 70.49,
+      "Specificity": 60.28,
+      "TP": 419,
+      "TN": 469,
+      "FP": 309,
+      "FN": 203
+    },
+    {
+      "Kawasan": "South America",
+      "Region_Full": "Tropical South America",
+      "Model": "XGBoost",
+      "Accuracy": 67.29,
+      "Precision": 64.64,
+      "Recall": 58.2,
+      "F1-Score": 61.25,
+      "AUC-ROC": 73.08,
+      "Specificity": 74.55,
+      "TP": 362,
+      "TN": 580,
+      "FP": 198,
+      "FN": 260
+    }
+  ],
+  "importance": {
+    "Tropical Africa": [
+      {
+        "Feature": "Milk_Yield_L",
+        "Importance_pct": 27.753505799967098,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Previous_Week_Avg_Yield",
+        "Importance_pct": 23.758621955404127,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Feed_Quantity_kg",
+        "Importance_pct": 4.529186523254432,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Ambient_Temperature_C",
+        "Importance_pct": 4.286611155453236,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Water_Intake_L",
+        "Importance_pct": 4.2699067233182495,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Heart_Rate_bpm",
+        "Importance_pct": 3.928980763087771,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Rumination_Time_hrs",
+        "Importance_pct": 3.900160637574927,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Resting_Hours",
+        "Importance_pct": 3.845767446551885,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Respiratory_Rate",
+        "Importance_pct": 3.4343223717511884,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Body_Temperature_C",
+        "Importance_pct": 3.4285290458122364,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Parity",
+        "Importance_pct": 1.8062629781461048,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Body_Condition_Score",
+        "Importance_pct": 1.7572946734814427,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Breed_Simmental",
+        "Importance_pct": 0.731813510748096,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Fleckvieh",
+        "Importance_pct": 0.7279585131355142,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Holstein-Friesian",
+        "Importance_pct": 0.7189125514853367,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Holstein_Zebu_Cross",
+        "Importance_pct": 0.5576983433000089,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Mixed",
+        "Importance_pct": 0.47854195286316287,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Boran",
+        "Importance_pct": 0.4597522639772634,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Intensive",
+        "Importance_pct": 0.4578325354875388,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Montbeliarde",
+        "Importance_pct": 0.448935886725768,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Semi_Intensive",
+        "Importance_pct": 0.4456820555896638,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Danish_Red",
+        "Importance_pct": 0.436794862563515,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Extensive",
+        "Importance_pct": 0.4317017159030505,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ankole",
+        "Importance_pct": 0.40781954344966825,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Brown_Swiss",
+        "Importance_pct": 0.4067383609779065,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Norwegian_Red",
+        "Importance_pct": 0.39153540418702065,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Pastoral",
+        "Importance_pct": 0.3900669254553067,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Africander",
+        "Importance_pct": 0.3649248430173413,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gangatiri",
+        "Importance_pct": 0.3267680531197982,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Rathi",
+        "Importance_pct": 0.32459466528369535,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Deoni",
+        "Importance_pct": 0.3043967200456646,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Butana",
+        "Importance_pct": 0.2704659834392801,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Krishna_Valley",
+        "Importance_pct": 0.24821361040179324,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey",
+        "Importance_pct": 0.23274925132212732,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Illawarra_Shorthorn",
+        "Importance_pct": 0.2297725169836516,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Milking_Shorthorn",
+        "Importance_pct": 0.22542356839637023,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_NDama",
+        "Importance_pct": 0.22407556060728026,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tipo_Carora",
+        "Importance_pct": 0.21758458926552296,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_White_Fulani",
+        "Importance_pct": 0.21086921310364956,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ongole",
+        "Importance_pct": 0.20825406872932664,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gir",
+        "Importance_pct": 0.19689820862906973,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Friesian_Sahiwal",
+        "Importance_pct": 0.18398043806032607,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ayrshire",
+        "Importance_pct": 0.17505257966999466,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Guernsey",
+        "Importance_pct": 0.17079576289799947,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Normande",
+        "Importance_pct": 0.1546202695756492,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Poll_Africa",
+        "Importance_pct": 0.15403944082215248,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kankrej",
+        "Importance_pct": 0.15176932251999078,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Girolando",
+        "Importance_pct": 0.145419911246195,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kenana",
+        "Importance_pct": 0.14456346222818597,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey_Zebu_Cross",
+        "Importance_pct": 0.14381817030382166,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Zebu_Cross_Brazil",
+        "Importance_pct": 0.1408719061752326,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Exotic_Local_Cross",
+        "Importance_pct": 0.13902084892335476,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Sahiwal",
+        "Importance_pct": 0.12170336635535771,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Sindhi",
+        "Importance_pct": 0.11207272164347404,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Milking_Zebu",
+        "Importance_pct": 0.11034209448059881,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tharparkar",
+        "Importance_pct": 0.10225689920544706,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Hariana",
+        "Importance_pct": 0.07374745389613825,
+        "Domain": "Genetika/Manajemen"
+      }
+    ],
+    "Tropical Asia": [
+      {
+        "Feature": "Milk_Yield_L",
+        "Importance_pct": 26.049011533371985,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Previous_Week_Avg_Yield",
+        "Importance_pct": 24.159182228538018,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Water_Intake_L",
+        "Importance_pct": 4.489745957086244,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Feed_Quantity_kg",
+        "Importance_pct": 4.454287023285812,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Resting_Hours",
+        "Importance_pct": 4.220438905366088,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Ambient_Temperature_C",
+        "Importance_pct": 4.192233406652956,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Rumination_Time_hrs",
+        "Importance_pct": 3.9343378516012355,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Heart_Rate_bpm",
+        "Importance_pct": 3.665814905532098,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Body_Temperature_C",
+        "Importance_pct": 3.4028957182134993,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Respiratory_Rate",
+        "Importance_pct": 3.2694030005303585,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Parity",
+        "Importance_pct": 1.836384761545086,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Body_Condition_Score",
+        "Importance_pct": 1.7306889692219958,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Breed_Holstein-Friesian",
+        "Importance_pct": 0.8409684442832709,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Brown_Swiss",
+        "Importance_pct": 0.7390916797231208,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_NDama",
+        "Importance_pct": 0.7226454453290515,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gangatiri",
+        "Importance_pct": 0.6695694257725525,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Fleckvieh",
+        "Importance_pct": 0.6634651843651225,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Africander",
+        "Importance_pct": 0.6004023489711695,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ankole",
+        "Importance_pct": 0.5382860317425209,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Milking_Shorthorn",
+        "Importance_pct": 0.5322889712822587,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Mixed",
+        "Importance_pct": 0.520077984177407,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Semi_Intensive",
+        "Importance_pct": 0.5001597928546324,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Boran",
+        "Importance_pct": 0.49805030522367705,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey",
+        "Importance_pct": 0.49683461281985397,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Pastoral",
+        "Importance_pct": 0.4961555164150702,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Extensive",
+        "Importance_pct": 0.479599117413287,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Intensive",
+        "Importance_pct": 0.46603671532381874,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Norwegian_Red",
+        "Importance_pct": 0.4100772216888422,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Danish_Red",
+        "Importance_pct": 0.3992928050915194,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Simmental",
+        "Importance_pct": 0.3948497161513924,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Girolando",
+        "Importance_pct": 0.28751243073022204,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Hariana",
+        "Importance_pct": 0.28509230639644106,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Montbeliarde",
+        "Importance_pct": 0.2470522541578591,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Butana",
+        "Importance_pct": 0.21515912697616826,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Guernsey",
+        "Importance_pct": 0.20865032824716967,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Milking_Zebu",
+        "Importance_pct": 0.20722145660171232,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Illawarra_Shorthorn",
+        "Importance_pct": 0.20019733694302744,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Normande",
+        "Importance_pct": 0.19813022005544684,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tipo_Carora",
+        "Importance_pct": 0.18975720633561818,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ayrshire",
+        "Importance_pct": 0.18707077976415817,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Rathi",
+        "Importance_pct": 0.179425360041121,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Deoni",
+        "Importance_pct": 0.1765149419010946,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ongole",
+        "Importance_pct": 0.1718623296732806,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Holstein_Zebu_Cross",
+        "Importance_pct": 0.16155658273390913,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey_Zebu_Cross",
+        "Importance_pct": 0.15393226755199535,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kankrej",
+        "Importance_pct": 0.15196712484257677,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Exotic_Local_Cross",
+        "Importance_pct": 0.1496838591140219,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Friesian_Sahiwal",
+        "Importance_pct": 0.14908198609079848,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Sahiwal",
+        "Importance_pct": 0.14845999475543173,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Krishna_Valley",
+        "Importance_pct": 0.14679492356540824,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Poll_Africa",
+        "Importance_pct": 0.13623188035824801,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_White_Fulani",
+        "Importance_pct": 0.1348358681754347,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Zebu_Cross_Brazil",
+        "Importance_pct": 0.11576606450643462,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gir",
+        "Importance_pct": 0.1143004299230257,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tharparkar",
+        "Importance_pct": 0.11190294476942506,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Sindhi",
+        "Importance_pct": 0.10585109287498133,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kenana",
+        "Importance_pct": 0.09371332334104751,
+        "Domain": "Genetika/Manajemen"
+      }
+    ],
+    "Tropical Australia/Oceania": [
+      {
+        "Feature": "Milk_Yield_L",
+        "Importance_pct": 28.081304610571152,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Previous_Week_Avg_Yield",
+        "Importance_pct": 23.407857324335733,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Water_Intake_L",
+        "Importance_pct": 4.485070791580763,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Ambient_Temperature_C",
+        "Importance_pct": 4.288284131645746,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Feed_Quantity_kg",
+        "Importance_pct": 4.238495162744563,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Rumination_Time_hrs",
+        "Importance_pct": 4.056851416776007,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Resting_Hours",
+        "Importance_pct": 3.9439359073222784,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Heart_Rate_bpm",
+        "Importance_pct": 3.416566662182521,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Body_Temperature_C",
+        "Importance_pct": 3.4095716742559343,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Respiratory_Rate",
+        "Importance_pct": 3.1638611466660573,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Parity",
+        "Importance_pct": 2.0200740649730293,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Body_Condition_Score",
+        "Importance_pct": 1.57233514706653,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Breed_Hariana",
+        "Importance_pct": 0.6755203042438966,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Semi_Intensive",
+        "Importance_pct": 0.6296789619548409,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Africander",
+        "Importance_pct": 0.6073691757645338,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Norwegian_Red",
+        "Importance_pct": 0.5753145720317575,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Holstein-Friesian",
+        "Importance_pct": 0.5419534057672134,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Danish_Red",
+        "Importance_pct": 0.5051589104991169,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gangatiri",
+        "Importance_pct": 0.46997318236298713,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Mixed",
+        "Importance_pct": 0.46273259337892014,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Brown_Swiss",
+        "Importance_pct": 0.4575672997786515,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Fleckvieh",
+        "Importance_pct": 0.454165826661874,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Montbeliarde",
+        "Importance_pct": 0.4281600587922656,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Pastoral",
+        "Importance_pct": 0.39224713895410995,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ankole",
+        "Importance_pct": 0.39140000218161514,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Intensive",
+        "Importance_pct": 0.3843297700929874,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Extensive",
+        "Importance_pct": 0.365897025465026,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_NDama",
+        "Importance_pct": 0.3484462694303669,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey_Zebu_Cross",
+        "Importance_pct": 0.33731975054066987,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Rathi",
+        "Importance_pct": 0.3310631389659876,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Friesian_Sahiwal",
+        "Importance_pct": 0.3161974526106284,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Deoni",
+        "Importance_pct": 0.31527629631969273,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ayrshire",
+        "Importance_pct": 0.29597146764428234,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Simmental",
+        "Importance_pct": 0.2908409104225846,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Milking_Shorthorn",
+        "Importance_pct": 0.2853658390007197,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Normande",
+        "Importance_pct": 0.27950978515839636,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Exotic_Local_Cross",
+        "Importance_pct": 0.27739567007024096,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ongole",
+        "Importance_pct": 0.2711351169148924,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Butana",
+        "Importance_pct": 0.25805731003476423,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey",
+        "Importance_pct": 0.25776577820380137,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Holstein_Zebu_Cross",
+        "Importance_pct": 0.24797435626383058,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Milking_Zebu",
+        "Importance_pct": 0.2442589519790841,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Girolando",
+        "Importance_pct": 0.2097502974200778,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tharparkar",
+        "Importance_pct": 0.20153383347405632,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kankrej",
+        "Importance_pct": 0.19822574702932355,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Boran",
+        "Importance_pct": 0.1885104199199071,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Illawarra_Shorthorn",
+        "Importance_pct": 0.17679059703065633,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Krishna_Valley",
+        "Importance_pct": 0.15849959061097182,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Poll_Africa",
+        "Importance_pct": 0.15721722996427204,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gir",
+        "Importance_pct": 0.14862701111827684,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_White_Fulani",
+        "Importance_pct": 0.14232456386189266,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Guernsey",
+        "Importance_pct": 0.11878945245337727,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kenana",
+        "Importance_pct": 0.11741829409701159,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Sahiwal",
+        "Importance_pct": 0.10826765441579488,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Zebu_Cross_Brazil",
+        "Importance_pct": 0.10628857349419703,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Sindhi",
+        "Importance_pct": 0.09848005461307427,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tipo_Carora",
+        "Importance_pct": 0.08702231888707485,
+        "Domain": "Genetika/Manajemen"
+      }
+    ],
+    "Tropical South America": [
+      {
+        "Feature": "Milk_Yield_L",
+        "Importance_pct": 26.651599715254882,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Previous_Week_Avg_Yield",
+        "Importance_pct": 23.091321461772026,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Feed_Quantity_kg",
+        "Importance_pct": 4.748875629907972,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Ambient_Temperature_C",
+        "Importance_pct": 4.746078986747753,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Water_Intake_L",
+        "Importance_pct": 4.551003538888316,
+        "Domain": "Ekologi"
+      },
+      {
+        "Feature": "Rumination_Time_hrs",
+        "Importance_pct": 4.04990086033846,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Heart_Rate_bpm",
+        "Importance_pct": 3.9098642111059414,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Resting_Hours",
+        "Importance_pct": 3.8865269881688036,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Body_Temperature_C",
+        "Importance_pct": 3.666160096099416,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Respiratory_Rate",
+        "Importance_pct": 3.31394392948629,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Parity",
+        "Importance_pct": 1.9453235004782286,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Body_Condition_Score",
+        "Importance_pct": 1.542002887829817,
+        "Domain": "Klinis"
+      },
+      {
+        "Feature": "Breed_Holstein-Friesian",
+        "Importance_pct": 0.8301821932971826,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Extensive",
+        "Importance_pct": 0.6441264335359526,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Semi_Intensive",
+        "Importance_pct": 0.6196545871577104,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Simmental",
+        "Importance_pct": 0.6144576038951185,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Norwegian_Red",
+        "Importance_pct": 0.554622489561877,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Mixed",
+        "Importance_pct": 0.5456088490827089,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_White_Fulani",
+        "Importance_pct": 0.5361178990582255,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Pastoral",
+        "Importance_pct": 0.5360150257450479,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Management_System_Intensive",
+        "Importance_pct": 0.5280602494128354,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Brown_Swiss",
+        "Importance_pct": 0.5111355467312071,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Krishna_Valley",
+        "Importance_pct": 0.4956128693092606,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_NDama",
+        "Importance_pct": 0.49205859145433106,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Fleckvieh",
+        "Importance_pct": 0.4814091823648435,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kenana",
+        "Importance_pct": 0.341820867134737,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ankole",
+        "Importance_pct": 0.3254789104101271,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey",
+        "Importance_pct": 0.3217647119969394,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Rathi",
+        "Importance_pct": 0.31695630417583,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Boran",
+        "Importance_pct": 0.2995887798578004,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Milking_Shorthorn",
+        "Importance_pct": 0.27665237494869604,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Africander",
+        "Importance_pct": 0.2676170736215024,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Hariana",
+        "Importance_pct": 0.26636317282705774,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Montbeliarde",
+        "Importance_pct": 0.24336784543134773,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gangatiri",
+        "Importance_pct": 0.2243830700412056,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Exotic_Local_Cross",
+        "Importance_pct": 0.2186039246694145,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Deoni",
+        "Importance_pct": 0.21225860930748625,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Danish_Red",
+        "Importance_pct": 0.2108399186775444,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Friesian_Sahiwal",
+        "Importance_pct": 0.2106842806222053,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Holstein_Zebu_Cross",
+        "Importance_pct": 0.19866656999434715,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ayrshire",
+        "Importance_pct": 0.19773525302638537,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Normande",
+        "Importance_pct": 0.1816760846115499,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Zebu_Cross_Brazil",
+        "Importance_pct": 0.18134758895118888,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Guernsey",
+        "Importance_pct": 0.18000545139727764,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Poll_Africa",
+        "Importance_pct": 0.17803487462486156,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tharparkar",
+        "Importance_pct": 0.1706525083964716,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Jersey_Zebu_Cross",
+        "Importance_pct": 0.1677200920223593,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Sahiwal",
+        "Importance_pct": 0.16073005656727793,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Ongole",
+        "Importance_pct": 0.15428229881538907,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Illawarra_Shorthorn",
+        "Importance_pct": 0.15168964116613268,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Girolando",
+        "Importance_pct": 0.1491312085923137,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Butana",
+        "Importance_pct": 0.14576448992848123,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Red_Sindhi",
+        "Importance_pct": 0.1416731188666382,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Kankrej",
+        "Importance_pct": 0.14023388473237036,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Tipo_Carora",
+        "Importance_pct": 0.10625770637811865,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Australian_Milking_Zebu",
+        "Importance_pct": 0.10245891299816468,
+        "Domain": "Genetika/Manajemen"
+      },
+      {
+        "Feature": "Breed_Gir",
+        "Importance_pct": 0.06389708852460058,
+        "Domain": "Genetika/Manajemen"
+      }
+    ]
+  }
+}
